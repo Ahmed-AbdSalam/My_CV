@@ -1,4 +1,6 @@
-<div align="center">
+<div align="center" markdown="1">
+
+🌐 **English** · [العربية](README.ar.md)
 
 # Ahmed Sherbini
 
@@ -31,9 +33,11 @@
 </tr>
 </table>
 
-**Contents:** [Summary](#-professional-summary) · [Experience](#-professional-experience) · [Products](#-personal-products--oracle-apex) · [Enterprise Projects](#-enterprise--freelance-projects) · [Skills](#-technical-skills) · [Certifications](#-certifications) · [Education](#-education)
+**Contents:** [Summary](#summary) · [Experience](#experience) · [Products](#products) · [Enterprise Projects](#projects) · [Skills](#skills) · [Certifications](#certifications) · [Education](#education)
 
 ---
+
+<a id="summary"></a>
 
 ## 👤 Professional Summary
 
@@ -48,6 +52,8 @@ Senior Oracle APEX Developer currently serving the **Ministry of National Guard 
 Background in modernizing legacy **Oracle Forms & Reports** systems and building complete, secure Oracle APEX products with role-based access, workflows, and automated deployment.
 
 ---
+
+<a id="experience"></a>
 
 ## 💼 Professional Experience
 
@@ -81,6 +87,8 @@ Background in modernizing legacy **Oracle Forms & Reports** systems and building
 
 ---
 
+<a id="products"></a>
+
 ## 🚀 Personal Products — Oracle APEX
 
 Complete products designed and built end to end in Oracle APEX, with Arabic UI, custom themes (day / night), role-based users, and a protected admin account.
@@ -103,25 +111,25 @@ Complete products designed and built end to end in Oracle APEX, with Arabic UI, 
 
 ---
 
+<a id="projects"></a>
+
 ## 🏢 Enterprise & Freelance Projects
 
-<details open>
-<summary><b>Large-Scale Data Transfer & Integration System</b> — Oracle APEX · NGINX · APIs · Web Services</summary>
+### Large-Scale Data Transfer & Integration System
+*Oracle APEX · NGINX · APIs · Web Services*
 
 - Contributed to a large-scale data transfer solution moving approximately **4 TB** between an Oracle database and an external server.
 - Used NGINX as an intermediary component to handle volume-related constraints.
 - Coordinated data exchange between systems through APIs and Web Services.
-</details>
 
-<details>
-<summary><b>Systems Registry</b> — Oracle APEX</summary>
+### Systems Registry
+*Oracle APEX*
 
 - Centralized catalog of internal applications: ownership, departments, technologies, authentication methods, and integrated services.
 - Improved visibility into application dependencies; UI follows the Saudi Digital Government theme.
-</details>
 
-<details>
-<summary><b>Asfour Crystal Systems</b> — 7 applications</summary>
+### Asfour Crystal Systems
+*7 applications*
 
 | System | Scope |
 |---|---|
@@ -132,23 +140,21 @@ Complete products designed and built end to end in Oracle APEX, with Arabic UI, 
 | Security System | Application-level security with dynamic role-based access control |
 | Bar System | Employee ordering with HR oversight and tracking |
 | Responsive Dashboard | Responsive dashboard initiative on Oracle Forms & Reports 6i |
-</details>
 
-<details>
-<summary><b>Freelance</b> — Stockify · Fast For Shipping Services</summary>
+### Freelance
+*Stockify · Fast For Shipping Services*
 
 - **Stockify:** inventory and order management — supplier intake, customer dispatch, stock movement, ingredient-based cost calculation, operational reports.
 - **Fast For Shipping Services:** employee, order, vehicle, financial, and user management with tracking and reports.
-</details>
 
-<details>
-<summary><b>Academic Projects</b></summary>
+### Academic Projects
 
 - **Pharmacy Stock Management** — C# and SQL Server.
 - **Air Travel Agency** — C#, .NET, and SQL Server.
-</details>
 
 ---
+
+<a id="skills"></a>
 
 ## 🧰 Technical Skills
 
@@ -166,6 +172,8 @@ Complete products designed and built end to end in Oracle APEX, with Arabic UI, 
 
 ---
 
+<a id="certifications"></a>
+
 ## 🏅 Certifications
 
 - **[Oracle APEX Certification](https://www.linkedin.com/in/ahmedsherbini1/overlay/Certifications/419377144/treasury/?profileId=ACoAACAMrs4B-oTFb18b22QZSdNrVUdVh46w3l8)** — Oracle APEX professional certification.
@@ -173,6 +181,8 @@ Complete products designed and built end to end in Oracle APEX, with Arabic UI, 
 - **[Egyptian Naval Forces — Experience Certificate](https://www.linkedin.com/in/ahmedsherbini1/overlay/Certifications/419188857/treasury/?profileId=ACoAACAMrs4B-oTFb18b22QZSdNrVUdVh46w3l8)** — professional experience documentation.
 
 ---
+
+<a id="education"></a>
 
 ## 🎓 Education
 
@@ -185,7 +195,7 @@ Graduation project: *Accident Detection and Avoidance Using Machine Learning.*
 
 ---
 
-<div align="center">
+<div align="center" markdown="1">
 
 *Oracle APEX · PL/SQL · Enterprise Application Development · Digital Transformation*
 
