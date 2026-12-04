@@ -1,6 +1,6 @@
 <div align="center" markdown="1">
 
-🌐 [English](README.md) · **العربية**
+🌐 [English](index.md) · **العربية**
 
 # أحمد شربيني
 
